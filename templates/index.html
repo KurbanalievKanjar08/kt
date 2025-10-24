@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ site_info.title }}</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+        .site-info {
+            text-align: center;
+        }
+        .site-info img {
+            width: 120px;
+            height: auto;
+            border-radius: 10px;
+        }
+        .contact {
+            margin-top: 20px;
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="site-info">
+        <img src="{{ site_info.logo.url }}" alt="Логотип">
+        <h1>{{ site_info.title }}</h1>
+        <p>{{ site_info.description }}</p>
+
+        <div class="contact">
+            <p><strong>Телефон:</strong> {{ site_info.phone_number }}</p>
+            <p><strong>Email:</strong> {{ site_info.email }}</p>
+            <p><strong>Адрес:</strong> {{ site_info.address }}</p>
+        </div>
+    </div>
+</body>
+</html>
